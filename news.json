@@ -1,32 +1,32 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-01",
  "items": [
   {
    "area": "Hoi An & Da Nang",
    "level": "watch",
-   "date": "2026-11-24",
-   "title": "Two rounds of heavy rain on the central coast, Nov 24–30",
-   "impact": "Forecasters warn of more than 500 mm (20 in) near Huế and Đà Nẵng, with the Thu Bồn river near alert levels 1–2. It should clear before Dec 7, but Hội An's riverside streets can stay wet for a few days. Watch the forecast here from Nov 27.",
+   "date": "2026-11-30",
+   "title": "Central coast floods ease after a week of heavy rain",
+   "impact": "Heavy rain from Huế to Khánh Hòa ran until Nov 30, putting about 1,700 homes underwater and pushing Đà Nẵng's rivers to alert levels 1–2. Forecasters expect it to ease now. Hội An's riverside streets can stay muddy for a few days, so check here again around Dec 5 before the Dec 7 flight; if the Thu Bồn is still high, lantern boats may not run.",
+   "source": "VnExpress International",
+   "url": "https://e.vnexpress.net/news/news/environment/nearly-1-700-homes-underwater-as-torrential-rain-lashes-central-vietnam-5149988.html"
+  },
+  {
+   "area": "Saigon",
+   "level": "info",
+   "date": "2026-11-30",
+   "title": "Unseasonal evening showers in Saigon, Dec 2–6",
+   "impact": "Forecasters expect another spell of rain, mostly late afternoon and evening, through Dec 6. Pack a light rain jacket for the Dec 6 Bar Rom dinner and take a Grab if it's pouring rather than walking the skyline route home.",
    "source": "Vietnam national weather centre via VietnamNet",
-   "url": "https://vietnamnet.vn/en/central-vietnam-faces-back-to-back-heavy-rains-and-worsening-flood-risks-2578331.html"
+   "url": "https://vietnamnet.vn/en/ho-chi-minh-city-and-southern-vietnam-brace-for-fresh-unseasonal-rains-2580077.html"
   },
   {
    "area": "Hanoi",
    "level": "info",
    "date": "2026-11-02",
    "title": "Weekend evening motorbike limits around Hoan Kiem Lake",
-   "impact": "From 7 PM to midnight Fri–Sun, petrol motorbikes are kept out of the lake's walking zone and the night market, through Dec 31. Grab bikes and cars aren't banned, but plan to walk the last stretch to the night market on Sat Dec 12.",
+   "impact": "From 7 PM to midnight Fri–Sun, petrol motorbikes are kept out of the lake's walking zone and the night market, through Dec 31. Grab bikes and cars aren't banned, but plan to walk the last stretch to the night market on Fri Dec 11 or Sat Dec 12.",
    "source": "Paul Tan / Hanoi city plan",
    "url": "https://paultan.org/2026/06/30/vietnam-postpones-petrol-motorcycle-ban-to-2028/"
-  },
-  {
-   "area": "Hoi An & Da Nang",
-   "level": "watch",
-   "date": "2026-10-28",
-   "title": "Central coast is still in its rainy season",
-   "impact": "Heavy rain hit central Vietnam in late October. The rain and flood season runs into December, and Hoi An's riverside streets flood in most years. Check the forecast the week before Dec 7; if the river is high, lantern boats may not run.",
-   "source": "Vietnamnet",
-   "url": "https://vietnamnet.vn/en/weather-news-tag5747631355328406215.html"
   }
  ]
 }
