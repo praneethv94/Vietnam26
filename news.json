@@ -1,41 +1,23 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
-  {
-   "area": "Saigon",
-   "level": "alert",
-   "date": "2026-12-04",
-   "title": "HCMC International Marathon on Sun Dec 6: central roads restricted Dec 5–6",
-   "impact": "Many central roads around Lê Duẩn and Nguyễn Bỉnh Khiêm are closed to cars this morning while the race runs, in past years until about 1 PM. Plan the morning on foot from 2 Hàm Nghi, and if a Grab is needed before 1 PM, walk to an open main road first and expect detours.",
-   "source": "Lao Động / race listing",
-   "url": "https://news.laodong.vn/giao-thong/tphcm-thong-bao-dieu-chinh-giao-thong-nhieu-tuyen-duong-dip-cuoi-tuan-1811542.ldo"
-  },
-  {
-   "area": "Saigon",
-   "level": "watch",
-   "date": "2026-12-01",
-   "title": "Nguyễn Huệ and Lê Lợi closed to traffic for the OCOP festival, Dec 3–6",
-   "impact": "Vehicles are kept off Nguyễn Huệ and Lê Lợi until 6 PM today, right beside our 2 Hàm Nghi stay. Set Grab pickups on Hàm Nghi itself. Bonus: the regional food and craft stalls on Nguyễn Huệ are a two-minute walk, worth a browse before they pack up this evening.",
-   "source": "Dân Trí International",
-   "url": "https://dtinews.dantri.com.vn/vietnam-today/hcm-city-to-close-central-streets-for-ocop-festival-20261201200740238.htm"
-  },
-  {
-   "area": "Whole trip",
-   "level": "info",
-   "date": "2026-12-02",
-   "title": "Possible tropical depression in the southern East Sea, Dec 5–8",
-   "impact": "Forecasters say a depression may form far offshore this weekend but is unlikely to reach the mainland. Nothing to change now; check the Dec 7 Saigon to Đà Nẵng flight status the night before.",
-   "source": "Tuổi Trẻ News",
-   "url": "https://news.tuoitre.vn/tropical-depression-may-form-in-east-vietnam-sea-this-weekend-103261202193801024.htm"
-  },
   {
    "area": "Hoi An & Da Nang",
    "level": "watch",
+   "date": "2026-12-06",
+   "title": "Tropical depression formed off the Paracels, moving away and weakening",
+   "impact": "It's far offshore west of Hoàng Sa, heading north-northwest and expected to weaken, with very little chance of reaching land. Đà Nẵng is forecast mostly dry Dec 7–8, with only a stray coastal shower. Check today's flight status before leaving for the airport, and skip sea swimming or boat trips on Mỹ Khê if red flags are up for big waves.",
+   "source": "Dân Trí / National Hydro-Met Center",
+   "url": "https://dantri.com.vn/thoi-tiet/xuat-hien-ap-thap-nhiet-doi-tren-bien-dong-suc-gio-giat-cap-8-20261206122941169.htm"
+  },
+  {
+   "area": "Hanoi",
+   "level": "info",
    "date": "2026-12-05",
-   "title": "Heavy rain forecast Huế to Đà Nẵng through Dec 7, more showers Dec 10–12",
-   "impact": "Forecasters expect heavy, locally very heavy rain from Huế to Đà Nẵng through Monday Dec 7, mostly in the afternoon and evening, and it's still flood season. Pack rain jackets in hand luggage for the Dec 7 flight, check the forecast before the Hội An evening, and skip the lantern boats if the river is high.",
-   "source": "Báo Nghệ An (national weather forecast)",
-   "url": "https://baonghean.vn/du-bao-thoi-tiet-den-07122026-mua-to-cuc-bo-mua-rat-to-tu-tp-hue-den-tp-da-nang-khanh-hoa-10356757.html"
+   "title": "Trần Hưng Đạo bridge works reroute traffic east of the Old Quarter",
+   "impact": "From Dec 5, the dike road by Lương Yên is closed, Trần Khánh Dư runs two-way and Lê Quý Đôn is one-way for cars. Expect a few extra minutes on the late-night Grab from Nội Bài on Dec 10, and set pickups right on Lò Sư.",
+   "source": "Vietnam.vn (Hanoi traffic notice)",
+   "url": "https://www.vietnam.vn/tu-5-12-ha-noi-phan-luong-giao-thong-phuc-vu-thi-cong-cau-tran-hung-dao"
   },
   {
    "area": "Hanoi",
