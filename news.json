@@ -1,14 +1,32 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "items": [
   {
-   "area": "Hoi An & Da Nang",
+   "area": "Hanoi & Ninh Binh",
    "level": "watch",
-   "date": "2026-12-06",
-   "title": "Tropical depression formed off the Paracels, moving away and weakening",
-   "impact": "It's far offshore west of Hoàng Sa, heading north-northwest and expected to weaken, with very little chance of reaching land. Đà Nẵng is forecast mostly dry Dec 7–8, with only a stray coastal shower. Check today's flight status before leaving for the airport, and skip sea swimming or boat trips on Mỹ Khê if red flags are up for big waves.",
-   "source": "Dân Trí / National Hydro-Met Center",
-   "url": "https://dantri.com.vn/thoi-tiet/xuat-hien-ap-thap-nhiet-doi-tren-bien-dong-suc-gio-giat-cap-8-20261206122941169.htm"
+   "date": "2026-12-07",
+   "title": "Cold front brings showers and cooler air to the north from Dec 10",
+   "impact": "Hanoi turns showery on Dec 10–11 with highs dropping to the low-to-mid 70s °F and cool mornings and nights (upper 60s °F); Dec 12 looks dry and cloudy. Pack a light jacket and a rain shell for the Ninh Bình day on Dec 11, and keep the late-night arrival on Dec 10 in mind if it's raining at Nội Bài.",
+   "source": "National Hydro-Met Center via Vietnam.vn",
+   "url": "https://www.vietnam.vn/mien-bac-sap-don-hai-dot-khong-khi-lanh-ha-noi-chuyen-ret-tu-ngay-10-12"
+  },
+  {
+   "area": "Da Nang",
+   "level": "info",
+   "date": "2026-12-07",
+   "title": "Tropical depression has fizzled out, but seas off the central coast stay rough",
+   "impact": "The system weakened and dissipated offshore on Dec 7 with no landfall. Seas from Huế to Quảng Ngãi still had 2–4 m waves, so swim only where lifeguards allow and skip boat trips if red flags are up. Flights aren't expected to be affected, but check status before the Dec 9 evening flight to Hanoi.",
+   "source": "Thanh Niên / National Hydro-Met Center",
+   "url": "https://thanhnien.vn/mien-bac-nang-33-do-c-ap-thap-nhiet-doi-suy-yeu-dang-tan-dan-185261207063227553.htm"
+  },
+  {
+   "area": "Hanoi",
+   "level": "info",
+   "date": "2026-12-07",
+   "title": "Defence expo at Gia Lâm airfield diverts traffic Dec 8–13",
+   "impact": "Police are rerouting traffic at 7 points around Gia Lâm (east bank of the Red River) for the international defence exhibition. It's away from the Old Quarter, but if a Grab gets routed over Chương Dương or Vĩnh Tuy bridges, allow a few extra minutes.",
+   "source": "Thể Thao & Văn Hóa (Hanoi police notice)",
+   "url": "https://thethaovanhoa.vn/ha-noi-phan-luong-giao-thong-phuc-vu-trien-lam-quoc-phong-quoc-te-viet-nam-nam-2026-202612071917099.htm"
   },
   {
    "area": "Hanoi",
