@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "items": [
   {
-   "area": "Hanoi & Ninh Binh",
-   "level": "watch",
-   "date": "2026-12-10",
-   "title": "Still cold in Hanoi today, warmer for the weekend",
-   "impact": "Fri Dec 11 stays chilly all day across the north: Hanoi 63–73 °F, cloudy with light rain in spots. Bring a jacket and a layer for the Ninh Bình boat, plus a compact umbrella. Sat–Sun warm up to highs around 72–77 °F, cool only at night and early morning, so flight day Dec 13 looks fine.",
-   "source": "National Hydro-Met Center via Vietnamnet",
-   "url": "https://vietnamnet.vn/du-bao-thoi-tiet-11-12-2026-khong-khi-lanh-anh-huong-mien-bac-2582499.html"
+   "area": "Hanoi",
+   "level": "info",
+   "date": "2026-12-11",
+   "title": "Dry, milder weekend before the flight home",
+   "impact": "Sat Dec 12 and Sun Dec 13 look dry in Hanoi: highs around 72–77 °F, cold mornings and nights near 64–68 °F. A light jacket for evenings is enough, no umbrella needed. The next cold front arrives after we leave, so flight day Dec 13 looks clear.",
+   "source": "National Hydro-Met Center via Dân Trí",
+   "url": "https://dantri.com.vn/thoi-tiet/ha-noi-va-nhieu-noi-o-mien-bac-tiep-tuc-ret-20261211185748260.htm"
   },
   {
    "area": "Hanoi",
@@ -33,7 +33,7 @@
    "level": "info",
    "date": "2026-11-02",
    "title": "Weekend evening motorbike limits around Hoan Kiem Lake",
-   "impact": "From 7 PM to midnight Fri–Sun, petrol motorbikes are kept out of the lake's walking zone and the night market, through Dec 31. Grab bikes and cars aren't banned, but tonight and Sat Dec 12 plan to walk the last stretch to the lake and night market.",
+   "impact": "From 7 PM to midnight Fri–Sun, petrol motorbikes are kept out of the lake's walking zone and the night market, through Dec 31. Grab bikes and cars aren't banned, but tonight (Sat Dec 12) plan to walk the last stretch to the lake and night market.",
    "source": "Paul Tan / Hanoi city plan",
    "url": "https://paultan.org/2026/06/30/vietnam-postpones-petrol-motorcycle-ban-to-2028/"
   }
